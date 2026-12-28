@@ -1,0 +1,33 @@
+# USW conditions form / 条件フォーム
+# Fill what you know. Leave the rest blank — USW states its assumptions.
+# 分かる範囲で埋めてください。空欄はUSWが前提として明記します。
+
+work: ""            # What you make or do, one sentence / 何を作る・何をするか、一文で
+                    # e.g. "Short anime on a smartphone" / 例「スマホでショートアニメ制作」
+
+priorities:         # Rank what matters. Delete or reorder. / 大事な順に並べ替え
+  - accuracy        # 正確さ
+  - speed           # 速さ
+  - quality         # 品質
+  - cost            # コスト
+  - upkeep          # 保守の楽さ
+
+constraints:
+  device: ""        # e.g. smartphone only, no PC / 例 スマホのみ、PCなし
+  tools_i_have: []  # tools, apps, accounts you already use / 既に使っている道具
+  cannot_use: []    # things to avoid / 使えない・使いたくないもの
+  language: ""      # language you work in / 作業言語
+
+existing_skills: [] # skills your agent already has / 既に入っているskill
+
+capabilities:       # optional; USW proposes this split if left blank
+  must_have: []     # covered 100% or the gap is reported / 必須（100%カバー）
+  nice_to_have: []  # weighted; overall coverage aims for ~80% / あれば良い
+
+budget:
+  max_skills: null  # how many you are willing to maintain / 保守できる上限（任意）
+  coverage: 80      # weighted percent overall; must-haves are always 100%
+                    # 全体の重み付き目標。必須は常に100%
+
+never: []           # hard limits, e.g. "no auto-posting", "no paid APIs"
+                    # 絶対条件。例「自動投稿しない」「有料APIを使わない」

@@ -2,6 +2,10 @@
 
 **The smallest skill set that does your work — with the rejected list, and the price of the last 20%.**
 
+> **skillを入れたいけど、どれを選んで何を捨てればいいか分からない人へ。**
+> 知らない人のskillを入れるのが怖い人にも。最小構成と、不採用の理由と、残り20%の代償を示します。
+> 日本語の使い方は [「日本語で使う」](#日本語で使う) へ。
+
 Anyone can search for skills. USW composes: it takes your conditions, finds existing Agent Skills on GitHub and the web, and builds the leanest set that covers your must-haves completely and about 80% of everything you asked for, weighted so you can check the arithmetic. What it leaves out is not hidden — rejected candidates come with reasons, and the uncovered remainder comes with its price, so you can buy the last 20% knowingly, or not.
 
 > 100% original is not the goal. A lean set you understand, can maintain, and can trust is the goal.
